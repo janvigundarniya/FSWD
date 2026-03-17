@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-blue-600 p-4 text-white">
+    <div class="container mx-auto flex justify-between">
+      <h1 class="text-xl font-bold">My Portfolio</h1>
+      <div class="space-x-4">
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#skills" class="hover:underline">Skills</a>
+        <a href="#projects" class="hover:underline">Projects</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="text-center py-20 bg-white">
+    <h2 class="text-4xl font-bold mb-4">Hi, I'm Janvi</h2>
+    <p class="text-lg">Web Developer | Student | Learner</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="container mx-auto py-16 px-4">
+    <h2 class="text-3xl font-bold mb-4">About Me</h2>
+    <p>
+      I am a student learning web development. This is my personal portfolio
+      website created using HTML5 and Tailwind CSS as part of my assignment.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="bg-gray-200 py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold mb-6">Skills</h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="bg-white p-4 text-center rounded shadow">HTML5</div>
+        <div class="bg-white p-4 text-center rounded shadow">CSS</div>
+        <div class="bg-white p-4 text-center rounded shadow">Tailwind CSS</div>
+        <div class="bg-white p-4 text-center rounded shadow">JavaScript</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="container mx-auto py-16 px-4">
+    <h2 class="text-3xl font-bold mb-6">Projects</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white p-4 rounded shadow">
+        <h3 class="font-bold text-xl">Portfolio Website</h3>
+        <p>A personal portfolio made using HTML5 and Tailwind CSS.</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <h3 class="font-bold text-xl">Mini Web App</h3>
+        <p>A simple frontend project created for practice.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-blue-600 text-white py-16">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-4">Contact Me</h2>
+      <p>Email: janvi@example.com</p>
+      <p>GitHub: github.com/janvi</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white text-center p-4">
+    © 2026 Janvi. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
